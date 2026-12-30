@@ -1,0 +1,53 @@
+{
+  "name": "@local/dsh-organized-memory",
+  "version": "1.5.1",
+  "description": "Organized cross-session long-term memory for DeepSeek Harness: one categorized memory shared by every conversation, four memory tiers with forgetting-curve reviews and archiving, a memory tool for the model, an automatic digest in new sessions, keyword-triggered recall, additive-only automatic per-turn screening and tiering, automatic tidying and low-tier compression, and a Memory page with a star-map visualization.",
+  "homepage": "https://github.com/Jielieva/dsh-organized-memory#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jielieva/dsh-organized-memory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jielieva/dsh-organized-memory/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "long-term-memory",
+    "knowledge-management"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

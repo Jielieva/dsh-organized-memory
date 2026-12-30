@@ -1,0 +1,4 @@
+- insert:
+    - id: organized-memory
+      name: '@local/dsh-organized-memory'
+      config: {}

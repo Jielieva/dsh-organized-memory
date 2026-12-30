@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Never commit personal memory data or local plugin-manager state.
+memory.json
+memory.md
+memory-archive.json
+memory.corrupt-*.json
+memory.corrupt-*.md
+memory-archive.corrupt-*.json
+.plugin-manager/
+.dsh-market/
